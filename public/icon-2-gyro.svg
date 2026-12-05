@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2733"/><stop offset="1" stop-color="#030b10"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cffafe"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5d0fe"/><stop offset="0.5" stop-color="#a855f7"/><stop offset="1" stop-color="#581c87"/></linearGradient>
+    <radialGradient id="core" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset="0.3" stop-color="#67e8f9"/><stop offset="0.75" stop-color="#0891b2"/><stop offset="1" stop-color="#083344"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="sh"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="170" fill="#22d3ee" opacity="0.18" filter="url(#blur)"/>
+  <g transform="rotate(-28 256 256)">
+    <ellipse cx="256" cy="266" rx="185" ry="72" fill="none" stroke="#000" stroke-width="22" opacity="0.5" filter="url(#sh)"/>
+    <ellipse cx="256" cy="256" rx="185" ry="72" fill="none" stroke="url(#c)" stroke-width="20"/>
+    <ellipse cx="256" cy="253" rx="185" ry="72" fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="4"/>
+  </g>
+  <g transform="rotate(28 256 256)">
+    <ellipse cx="256" cy="266" rx="185" ry="72" fill="none" stroke="#000" stroke-width="22" opacity="0.5" filter="url(#sh)"/>
+    <ellipse cx="256" cy="256" rx="185" ry="72" fill="none" stroke="url(#p)" stroke-width="20"/>
+    <ellipse cx="256" cy="253" rx="185" ry="72" fill="none" stroke="#fff" stroke-opacity="0.4" stroke-width="4"/>
+  </g>
+  <circle cx="256" cy="256" r="66" fill="url(#core)"/>
+  <ellipse cx="236" cy="232" rx="24" ry="14" transform="rotate(-35 236 232)" fill="#fff" opacity="0.85"/>
+</svg>

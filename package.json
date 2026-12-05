@@ -1,0 +1,29 @@
+{
+  "name": "meghna-all-15-modules",
+  "version": "4.11.0",
+  "private": true,
+  "description": "Meghna AI - All 15 Feature Modules, Real Three.js 3D WebGL Background, 3 App Icons, Live Speech/TTS, Gemini 2.5 Flash & GitHub APK Builder",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.1",
+    "@capacitor/core": "^7.0.1",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0",
+    "@capacitor/local-notifications": "^7.0.1",
+    "@capacitor-community/speech-recognition": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}

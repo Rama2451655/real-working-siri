@@ -1,0 +1,8 @@
+{
+  "appId": "com.meghna.all15",
+  "appName": "Meghna AI",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
